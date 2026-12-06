@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio of Pyie Sone Aung — Cloud Infrastructure & SRE Leader",
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
